@@ -1,6 +1,9 @@
 # Prompt — lumière « mood board » pour photos de bureaux
 
-À joindre avec : **1)** la photo à retoucher (en premier) et **2)** `moodboard-reference.jpg` (en second).
+Pour qui a déjà ses photos d'origine et veut leur donner l'ambiance du mood board, sans toucher
+aux visages, aux logos ni au contenu.
+
+À joindre avec : **1)** votre photo d'origine (en premier) et **2)** `moodboard-reference.jpg` (en second).
 Le prompt est en anglais : les modèles d'image le suivent mieux. Fonctionne avec les IA qui
 *éditent* une image (Nano Banana / Gemini, GPT Image / ChatGPT, Flux Kontext, Magnific, Firefly…).
 
